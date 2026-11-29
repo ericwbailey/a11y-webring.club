@@ -1,10 +1,16 @@
 {
   "date": "2023-02-01T13:26",
   "name": "Dennis Lembree",
-  "url": "https://www.dennislembree.com/",
   "roles": [ "Digital accessibility professional" ],
-  "github": null,
-  "linkedin": "https://www.linkedin.com/in/lembree/",
-  "mastodon": "https://mastodon.social/@dennisl",
-  "rss": "https://www.webaxe.org/feed/"
+  "urls": {
+    "homepage": "https://www.dennislembree.com/",
+    "accessibilityStatement": null,
+    "webringLink": "https://www.dennislembree.com/#a11y-webring-club"
+  },
+  "social": {
+    "github": null,
+    "linkedin": "https://www.linkedin.com/in/lembree/",
+    "mastodon": "https://mastodon.social/@dennisl",
+    "rss": "https://www.webaxe.org/feed/"
+  }
 }

@@ -1,10 +1,16 @@
 {
   "date": "2023-02-01T23:36",
   "name": "Steve Barnett",
-  "url": "https://human-centred.nz/",
   "roles": [ "Front-end developer", "User experience designer" ],
-  "github": null,
-  "linkedin": "https://www.linkedin.com/in/steve-barnett/",
-  "mastodon": null,
-  "rss": null
+  "urls": {
+    "homepage": "https://human-centred.nz/",
+    "accessibilityStatement": null,
+    "webringLink": "https://human-centred.nz/#a11y-webring-club"
+  },
+  "social": {
+    "github": null,
+    "linkedin": "https://www.linkedin.com/in/steve-barnett/",
+    "mastodon": null,
+    "rss": null
+  }
 }

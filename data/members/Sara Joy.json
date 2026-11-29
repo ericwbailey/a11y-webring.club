@@ -1,11 +1,16 @@
 {
   "date": "2023-07-04T00:00",
   "name": "Sara Joy",
-  "url": "https://sarajoy.dev/",
   "roles": [ "Front end developer", "Accessibility enthusiast" ],
-  "accessibilityStatement": "https://sarajoy.dev/#a11y",
-  "github": null,
-  "linkedin": null,
-  "mastodon": "https://front-end.social/@sarajw",
-  "rss": "https://sarajoy.dev/rss.xml"
+  "urls": {
+    "homepage": "https://sarajoy.dev/",
+    "accessibilityStatement": "https://sarajoy.dev/#a11y",
+    "webringLink": "https://sarajoy.dev/#a11y-webring-club"
+  },
+  "social": {
+    "github": null,
+    "linkedin": null,
+    "mastodon": "https://front-end.social/@sarajw",
+    "rss": "https://sarajoy.dev/rss.xml"
+  }
 }

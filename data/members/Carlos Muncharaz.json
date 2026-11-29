@@ -1,11 +1,17 @@
 {
   "date": "2025-11-16",
   "name": "Carlos Muncharaz",
-  "url": "https://www.muncharaz.eu/en",
   "roles": [ "Web developer", "Disability rights activist" ],
-  "github": "https://github.com/cmuncharaz",
-  "linkedin": "https://www.linkedin.com/in/cmuncharaz/",
-  "bluesky": null,
-  "mastodon": null,
-  "rss": null
+  "urls": {
+    "homepage": "https://www.muncharaz.eu/en",
+    "accessibilityStatement": null,
+    "webringLink": "https://www.muncharaz.eu/en#a11y-webring-club"
+  },
+  "social": {
+    "github": "https://github.com/cmuncharaz",
+    "linkedin": "https://www.linkedin.com/in/cmuncharaz/",
+    "bluesky": null,
+    "mastodon": null,
+    "rss": null
+  }
 }

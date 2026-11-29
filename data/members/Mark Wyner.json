@@ -1,15 +1,21 @@
 {
   "date": "2025-12-22T00:00",
   "name": "Mark Wyner",
-  "url": "https://markwyner.com/colophon",
   "roles": [
     "Designer",
     "Developer"
   ],
-  "mastodon": "https://mas.to/@markwyner",
-  "rss": "https://markwrites.io/feed.xml",
-  "codeberg": "https://codeberg.org/markwyner",
-  "github": "https://github.com/markwyner",
-  "linkedin": "https://www.linkedin.com/in/markwyner",
-  "bluesky": null
+  "urls": {
+    "homepage": "https://markwyner.com/",
+    "accessibilityStatement": "https://markwyner.com/colophon/",
+    "webringLink": "https://markwyner.com/colophon/#:~:text=A11y%2DWebring%2Eclub"
+  },
+  "social": {
+    "mastodon": "https://mas.to/@markwyner",
+    "rss": "https://markwrites.io/feed.xml",
+    "codeberg": "https://codeberg.org/markwyner",
+    "github": "https://github.com/markwyner",
+    "linkedin": "https://www.linkedin.com/in/markwyner",
+    "bluesky": null
+  }
 }

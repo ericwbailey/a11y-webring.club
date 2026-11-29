@@ -1,11 +1,16 @@
 {
   "date": "2023-01-26T12:39",
   "name": "Winnie Bosibori",
-  "url": "https://bosibori.netlify.app/",
   "roles": [ "Accessibility engineer" ],
-  "github": null,
-  "linkedin": "https://www.linkedin.com/in/winnie-bosibori-b37601141/",
-  "mastodon": "https://mstdn.social/@MissB",
-  "rss": null
-
+  "urls": {
+    "homepage": "https://bosibori.netlify.app/",
+    "accessibilityStatement": null,
+    "webringLink": "https://bosibori.netlify.app/#a11y-webring-club"
+  },
+  "social": {
+    "github": null,
+    "linkedin": "https://www.linkedin.com/in/winnie-bosibori-b37601141/",
+    "mastodon": "https://mstdn.social/@MissB",
+    "rss": null
+  }
 }

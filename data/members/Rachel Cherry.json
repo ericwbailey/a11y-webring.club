@@ -1,13 +1,18 @@
 {
   "date": "2023-09-12T00:00",
   "name": "Rachel Cherry",
-  "url": "https://rachelcherry.me/",
   "roles": [ "Digital accessibility specialist", "Data scientist", "Engineer" ],
-  "accessibilityStatement": null,
-  "github": "https://github.com/bamadesigner",
-  "codeberg": null,
-  "linkedin": "https://www.linkedin.com/in/rachelmcherry/",
-  "bluesky": "https://bsky.app/profile/rachelcherry.me",
-  "mastodon": "https://higheredweb.social/web/@rachelcherry",
-  "rss": "https://rachelcherry.me/rss"
+  "urls": {
+    "homepage": "https://rachelcherry.me/",
+    "accessibilityStatement": null,
+    "webringLink": "https://rachelcherry.me/#a11y-webring-club"
+  },
+  "social": {
+    "github": "https://github.com/bamadesigner",
+    "codeberg": null,
+    "linkedin": "https://www.linkedin.com/in/rachelmcherry/",
+    "bluesky": "https://bsky.app/profile/rachelcherry.me",
+    "mastodon": "https://higheredweb.social/web/@rachelcherry",
+    "rss": "https://rachelcherry.me/rss"
+  }
 }

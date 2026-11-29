@@ -1,12 +1,17 @@
 {
   "date": "2024-12-09T00:00",
   "name": "Jayesh Bhoot",
-  "url": "https://bhoot.dev",
   "roles": [ "Software developer" ],
-  "accessibilityStatement": "https://bhoot.dev/accessibility-statement",
-  "github": "https://github.com/jbhoot",
-  "linkedin": "https://www.linkedin.com/in/jbhoot/",
-  "bluesky": "https://bsky.app/profile/bhoot.dev",
-  "mastodon": "https://functional.cafe/@bhoot",
-  "rss": "https://bhoot.dev/feed.xml"
+  "urls": {
+    "homepage": "https://bhoot.dev/",
+    "accessibilityStatement": "https://bhoot.dev/accessibility-statement",
+    "webringLink": "https://bhoot.org/about-website/#part-of-webrings"
+  },
+  "social": {
+    "github": "https://github.com/jbhoot",
+    "linkedin": "https://www.linkedin.com/in/jbhoot/",
+    "bluesky": "https://bsky.app/profile/bhoot.dev",
+    "mastodon": "https://functional.cafe/@bhoot",
+    "rss": "https://bhoot.dev/feed.xml"
+  }
 }

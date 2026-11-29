@@ -1,12 +1,18 @@
 {
   "date": "2025-04-15T00:00",
   "name": "Zachary Kai",
-  "url": "https://zacharykai.net",
-  "roles": [ 
+  "roles": [
     "Writer",
     "Amateur Programmer"
   ],
-  "github": "https://github.com/zk-codes",
-  "linkedin": "https://www.linkedin.com/in/zachary-kai/",
-  "rss": "https://zacharykai.net/assets/rss.xml"
+  "urls": {
+    "homepage": "https://zacharykai.net/",
+    "accessibilityStatement": "https://zacharykai.net/accessibility",
+    "webringLink": "https://zacharykai.net/webrings#:~:text=a11y%2Dwebring%2Eclub"
+  },
+  "social": {
+    "github": "https://github.com/zk-codes",
+    "linkedin": "https://www.linkedin.com/in/zachary-kai/",
+    "rss": "https://zacharykai.net/assets/rss.xml"
+  }
 }

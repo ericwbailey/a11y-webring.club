@@ -1,10 +1,16 @@
 {
   "date": "2023-01-21T03:35",
   "name": "Rachele DiTullio",
-  "url": "https://racheleditullio.com/",
   "roles": [ "Accessibility engineer" ],
-  "github": null,
-  "linkedin": "https://www.linkedin.com/in/racheleditullio/",
-  "mastodon": "https://mastodon.social/@racheled",
-  "rss": null
+  "urls": {
+    "homepage": "https://racheleditullio.com/",
+    "accessibilityStatement": "https://racheleditullio.com/accessibility-statement/",
+    "webringLink": "https://racheleditullio.com/#a11y-webring-club"
+  },
+  "social": {
+    "github": null,
+    "linkedin": "https://www.linkedin.com/in/racheleditullio/",
+    "mastodon": "https://mastodon.social/@racheled",
+    "rss": null
+  }
 }

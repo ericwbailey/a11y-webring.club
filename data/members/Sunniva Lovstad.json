@@ -1,13 +1,18 @@
 {
   "date": "2025-03-28T00:00",
   "name": "Sunniva Løvstad",
-  "url": "https://sunniva.garden/en/webring",
   "roles": [ "Student", "Indieweb enthusiast" ],
-  "accessibilityStatement": "https://sunniva.garden/en/accessibility-declaration",
-  "github": "https://github.com/turtlegarden",
-  "codeberg": "https://codeberg.org/turtle",
-  "linkedin": null,
-  "bluesky": null,
-  "mastodon": null,
-  "rss": null
+  "urls": {
+    "homepage": "https://sunniva.garden/en/",
+    "accessibilityStatement": "https://sunniva.garden/en/accessibility-declaration",
+    "webringLink": "https://sunniva.garden/en/webring/#accesibility"
+  },
+  "social": {
+    "github": "https://github.com/turtlegarden",
+    "codeberg": "https://codeberg.org/turtle",
+    "linkedin": null,
+    "bluesky": null,
+    "mastodon": null,
+    "rss": null
+  }
 }

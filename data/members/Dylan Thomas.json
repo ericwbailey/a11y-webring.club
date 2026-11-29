@@ -1,10 +1,16 @@
 {
   "date": "2023-01-23T15:34",
   "name": "Dylan Thomas",
-  "url": "https://dht.is",
   "roles": [ "Product manager", "Accessibility advocate" ],
-  "github": null,
-  "linkedin": "https://www.linkedin.com/in/dylanhthomas/",
-  "mastodon": null,
-  "rss": "https://dht.is/writing/index.xml"
+  "urls": {
+    "homepage": "https://dht.is",
+    "accessibilityStatement": null,
+    "webringLink": "https://dht.is#a11y-webring-club"
+  },
+  "social": {
+    "github": null,
+    "linkedin": "https://www.linkedin.com/in/dylanhthomas/",
+    "mastodon": null,
+    "rss": "https://dht.is/writing/index.xml"
+  }
 }

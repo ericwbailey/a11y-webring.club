@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30T00:00",
+  "name": "Graham Van Pelt",
+  "roles": [ "Web and game developer" ],
+  "urls": {
+    "homepage": "https://gvp.fyi/",
+    "accessibilityStatement": "https://gvp.fyi/accessibility/",
+    "webringLink": "https://gvp.fyi/webrings/#a11y-webring-club"
+  },
+  "social": {
+    "github": "https://github.com/GVPproj",
+    "codeberg": null,
+    "linkedin": null,
+    "bluesky": null,
+    "mastodon": null,
+    "rss": "https://gvp.fyi/rss.xml"
+  }
+}

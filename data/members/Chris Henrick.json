@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-08T00:00",
+  "name": "Chris Henrick",
+  "roles": [ "Frontend Developer", "Design Engineer" ],
+  "urls": {
+    "homepage": "https://clhenrick.io/",
+    "accessibilityStatement": "https://clhenrick.io/about/accessibility/",
+    "webringLink": "https://clhenrick.io/about/"
+  },
+  "social": {
+    "github": "https://github.com/clhenrick",
+    "codeberg": null,
+    "linkedin": "https://www.linkedin.com/in/chrishenrick/",
+    "bluesky": "https://bsky.app/profile/clhenrick.bsky.social",
+    "mastodon": "https://indieweb.social/@clhenrick",
+    "rss": "https://clhenrick.io/feed.xml"
+  }
+}

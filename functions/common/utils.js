@@ -12,18 +12,19 @@ members.sort((a, b) => {
 })
 
 export const redirect = site => {
-    const statusMessage = `redirecting to: ${site.url}`
+    const homepage = site.urls.homepage
+    const statusMessage = `redirecting to: ${homepage}`
     console.log(statusMessage)
 
     return {
         statusCode: 303,
-        headers: { Location: site.url },
+        headers: { Location: homepage },
         body: statusMessage
     }
 }
 
 export const getIndex = url =>
-    url ? members.findIndex(site => url.startsWith(site.url)) : -1
+    url ? members.findIndex(site => url.startsWith(site.urls.homepage)) : -1
 
 export const getNext = url => {
     const index = getIndex(url)
@@ -47,7 +48,7 @@ export const getPrevious = url => {
 
 export const getRandom = url => {
     const selection = url
-        ? members.filter(site => !url.includes(site.url))
+        ? members.filter(site => !url.includes(site.urls.homepage))
         : members
     const randomIndex = Math.floor(Math.random() * selection.length)
     return selection[randomIndex]

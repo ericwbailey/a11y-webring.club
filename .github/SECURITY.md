@@ -37,7 +37,7 @@ All dependencies are also server-side rendered, and not exposed to the client.
 
 The webring is precompiled on Netlify. Nearly all content is static, save for [the redirect functions](https://github.com/ericwbailey/a11y-webring.club/tree/main/functions).
 
-[The webring code](https://a11y-webring.club/#list-the-webring-on-your-website) is entirely static HTML, and does not require CSS, JavaScript, or other technologies to work—Netlify handles this.
+[The webring code](https://a11y-webring.club/#join-the-webring) is entirely static HTML, and does not require CSS, JavaScript, or other technologies to work—Netlify handles this.
 
 ## Analytics
 

@@ -1,8 +1,8 @@
 <div class="c-embed">
 <h2
-  id="list-the-webring-on-your-website"
+  id="join-the-webring"
   tabindex="-1">
-  List the webring on your website
+  Join the webring
 </h2>
 <ol>
   <li>Copy and paste <a class="[ u-color-text-secondary ]" href="#code">the webring code</a> somewhere on your website</li>
@@ -20,7 +20,10 @@
   &#x3C;/ul&#x3E;
 &#x3C;/nav&#x3E;
 </code></pre>
-<button class="[ u-button u-scale-on-hover u-icon-press ] [ c-copy-button ]" onclick="copyContent()" type="button">
+<button
+  type="button"
+  class="[ u-button u-scale-on-hover u-icon-press ] [ c-copy-button ]"
+  onclick="navigator.clipboard.writeText(document.getElementById('code').textContent)">
   <svg class="[ c-icon ]"><use xlink:href="#copy"></use></svg>
   <span class="[ u-hide-visually ]">Copy code</span>
 </button>

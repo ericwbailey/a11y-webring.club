@@ -4,10 +4,11 @@
   "roles": [ "Design technologist", "Accessibility advocate" ],
   "urls": {
     "homepage": "https://mattobee.com/",
-    "accessibilityStatement": null,
+    "accessibilityStatement": "https://mattobee.com/accessibility",
     "webringLink": "https://mattobee.com/#a11y-webring-club"
   },
   "social": {
+    "bluesky": "https://bsky.app/profile/obee.me",
     "github": "https://github.com/mattobee",
     "linkedin": "https://linkedin.com/in/mattobee",
     "mastodon": "https://mastodon.social/@mattobee",

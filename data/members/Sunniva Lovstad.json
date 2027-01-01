@@ -3,9 +3,9 @@
   "name": "Sunniva Løvstad",
   "roles": [ "Student", "Indieweb enthusiast" ],
   "urls": {
-    "homepage": "https://sunniva.garden/en/",
+    "homepage": "https://sunniva.garden/",
     "accessibilityStatement": "https://sunniva.garden/en/accessibility-declaration",
-    "webringLink": "https://sunniva.garden/en/webring/#accesibility"
+    "webringLink": "https://sunniva.garden/en/webring/#a11y-webring-club"
   },
   "social": {
     "github": "https://github.com/turtlegarden",

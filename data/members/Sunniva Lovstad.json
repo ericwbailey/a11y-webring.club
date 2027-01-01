@@ -3,16 +3,16 @@
   "name": "Sunniva Løvstad",
   "roles": [ "Student", "Indieweb enthusiast" ],
   "urls": {
-    "homepage": "https://sunniva.garden/en/",
+    "homepage": "https://sunniva.garden/",
     "accessibilityStatement": "https://sunniva.garden/en/accessibility-declaration",
-    "webringLink": "https://sunniva.garden/en/webring/#accesibility"
+    "webringLink": "https://sunniva.garden/en/webring/#a11y-webring-club"
   },
   "social": {
     "github": "https://github.com/turtlegarden",
     "codeberg": "https://codeberg.org/turtle",
     "linkedin": null,
     "bluesky": null,
-    "mastodon": null,
+    "mastodon": "https://gts.turtle.garden/@turtle",
     "rss": null
   }
 }

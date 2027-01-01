@@ -12,7 +12,7 @@
     "codeberg": "https://codeberg.org/turtle",
     "linkedin": null,
     "bluesky": null,
-    "mastodon": null,
+    "mastodon": "https://gts.turtle.garden/@turtle",
     "rss": null
   }
 }
